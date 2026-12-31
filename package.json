@@ -1,0 +1,21 @@
+{
+  "name": "skyward-isles",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base=./",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "e2e": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "vite": "6.4.2",
+    "playwright": "1.61.1",
+    "prettier": "3.5.3"
+  }
+}
